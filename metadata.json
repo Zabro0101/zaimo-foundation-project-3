@@ -1,0 +1,8 @@
+{
+  "name": "Zaimo Foundation",
+  "description": "Improving Lives, One Community at a Time - Clean water, education support, Islamic learning and emergency relief for families in need across Tanzania.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
